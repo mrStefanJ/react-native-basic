@@ -2,6 +2,14 @@
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
+## Description
+
+I developed a simple React Native application with two main functionalities:
+
+Adding numbers – the user can add new items up to a predefined maximum. There is a modal window with a list of numbers where the user can select the missing numbers. When the group is complete, the application displays the ✅ icon.
+
+Entering text – in the second tab, the user can enter text. After submitting, the application displays the entered text along with a checkbox.
+
 ## Get started
 
 1. Install dependencies
